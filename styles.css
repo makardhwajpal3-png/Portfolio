@@ -1,0 +1,25 @@
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+
+nav a:hover {
+  color: red;
+  transition: color 0.3s ease;
+}
+
+
+input, textarea {
+  outline: none;
+  border: 1px solid #ccc;
+}
+
+
+button {
+  transition: transform 0.2s ease;
+}
+button:hover {
+  transform: scale(1.05);
+}
